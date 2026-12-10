@@ -312,6 +312,7 @@ Squirrel TV,Squirrel
 Squirrel 2,SQUIRREL2,
 Daystar Espanol,Daystar Espanol
 M+ Navidad,M+ NAVIDAD,https://raw.githubusercontent.com/galcn10/miEPG_tivimate/main/logos/mnavidad.png
+M+ Thriller,M+ THRILLER,https://raw.githubusercontent.com/galcn10/miEPG_tivimate/main/logos/mthriller.png
 M+ Tierra Media,M+Tierra Media
 Primera Federación,1ª FEDERACION HD
 DAZN Baloncesto,DAZNBaloncesto
